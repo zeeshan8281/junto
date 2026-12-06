@@ -1,0 +1,53 @@
+{
+  "name": "junto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One task in. Claude, Codex and Gemini work it in parallel. One cross-examined answer out. Shared memory included.",
+  "bin": {
+    "junto": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/core.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "marked": "^18.4.0",
+    "marked-terminal": "^8.0.1"
+  },
+  "keywords": [
+    "claude",
+    "codex",
+    "gemini",
+    "ai-agents",
+    "multi-agent",
+    "orchestration",
+    "cli",
+    "anthropic",
+    "openai",
+    "google"
+  ],
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeeshan8281/junto.git"
+  },
+  "bugs": "https://github.com/zeeshan8281/junto/issues",
+  "homepage": "https://github.com/zeeshan8281/junto#readme"
+}
