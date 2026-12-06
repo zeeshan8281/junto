@@ -1,5 +1,5 @@
 {
-  "name": "junto",
+  "name": "@zeeshan8281/junto",
   "version": "0.1.0",
   "type": "module",
   "description": "One task in. Claude, Codex and Gemini work it in parallel. One cross-examined answer out. Shared memory included.",

@@ -38,7 +38,7 @@ The name comes from Benjamin Franklin's **Junto** — the club he started in 172
 ## Install
 
 ```bash
-npm install -g junto
+npm install -g @zeeshan8281/junto
 ```
 
 **Prerequisites** — at least one of these CLIs, installed and logged in:
